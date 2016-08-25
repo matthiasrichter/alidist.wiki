@@ -16,3 +16,7 @@ Fetch a local clone of the alidist recipes. The repository contains different se
     git checkout IB/v5-08/o2
     cd ..
 
+Now the build process can be started. The default setup has a lot of dependencies since AliRoot is fully installed and a number of other packages. AliRoot, FairRoot and O2 are compiled with ROOT v6.06.04. **Note** the full installation needs close to 20 GB and ROOT 6 compilation needs temporarily about 12 GB to compile the LLVM interpreter. Lets hope that this will improve at some point.
+
+### Custom O2 installation
+A *development* recipe can be found in this repository.
