@@ -4,7 +4,7 @@ All ALICE software packages can now be built using the **alibuild** script packa
 ### Standard O2 installation
 The standard installation comes with a lot of packages, read below if you want to install a reduced set.
 
-The official way to install the `alibuild` package is using `pip` which will install it in the system when the recommended command is used `pip install alibuild`  
+The official way to install the `alibuild` package is using `pip` which will install it in the system if the recommended command is used `pip install alibuild`  
 Alternatively one can check out directly the package.
 
     git clone https://github.com/alisw/alibuild
@@ -32,3 +32,9 @@ A *development* recipe can be found in this repository.
 
 Build process is now the same as in the standard installation. Once the remote repository and the remote tracking branch is set up, one can switch arbitrarily between the different branches using `git checkout branchname`.
 
+### Setting up a development version of O2
+The code base can be cloned directly from the local alibuild mirror. In order to receive updates directly, the remote url is adjusted to the remote repository. An additional fork can be added
+
+    git clone -s sw/MIRROR/o2 O2
+    git remote set-url origin https://github.com/AliceO2Group/AliceO2
+    git remote add choose_name_of_the_fork url_of_the_fork # https://github.com/myfork/AliceO2
