@@ -8,6 +8,9 @@ All ALICE software packages can now be built using the **alibuild** script packa
 ### Standard O2 installation
 The standard installation comes with a lot of packages, read below if you want to install a reduced set.
 
+#### Preparation
+Make your local software folder, all command sequences expect that your current working directory is this local folder.
+
 The official way to install the `alibuild` package is using `pip` which will install it in the system if the recommended command is used `pip install alibuild`  
 Alternatively one can check out directly the package.
 
