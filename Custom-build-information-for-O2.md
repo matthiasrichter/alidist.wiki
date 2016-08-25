@@ -5,11 +5,11 @@
 
 All ALICE software packages can now be built using the **alibuild** script package ([alisw.github.io/alibuild](https://alisw.github.io/alibuild/)). The actual information what should be built and how is specified in so called recipes in the repository [alidist](https://github.com/alisw/alidist).
 
+### Preparation
+Make your local software folder, all command sequences expect that your current working directory is this local folder.
+
 ### Standard O2 installation
 The standard installation comes with a lot of packages, read below if you want to install a reduced set.
-
-#### Preparation
-Make your local software folder, all command sequences expect that your current working directory is this local folder.
 
 The official way to install the `alibuild` package is using `pip` which will install it in the system if the recommended command is used `pip install alibuild`  
 Alternatively one can check out directly the package.
