@@ -1,4 +1,8 @@
 ## Custom build information for O2
+[Standard O2 installation](#Standard O2 installation)
+[Custom O2 installation](#Custom O2 installation)
+[Setting up a development version of O2](#Setting up a development version of O2)
+
 All ALICE software packages can now be built using the **alibuild** script package ([alisw.github.io/alibuild](https://alisw.github.io/alibuild/)). The actual information what should be built and how is specified in so called recipes in the repository [alidist](https://github.com/alisw/alidist).
 
 ### Standard O2 installation
