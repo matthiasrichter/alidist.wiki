@@ -1,8 +1,8 @@
 ## Custom build information for O2
-All ALICE software packages can now be built using the **alibuild** script package. The actual information what should 
-be built and how is specified in so called recipes in the repository **alidist**.
+All ALICE software packages can now be built using the **alibuild** script package. The actual information what should be built and how is specified in so called recipes in the repository **alidist**.
 
 ### Standard O2 installation
+The standard installation comes with a lot of packages, read below if you want to install a reduced set.
 
     pip install alibuild
 or you can check out directly the package.
@@ -18,5 +18,16 @@ Fetch a local clone of the alidist recipes. The repository contains different se
 
 Now the build process can be started. The default setup has a lot of dependencies since AliRoot is fully installed and a number of other packages. AliRoot, FairRoot and O2 are compiled with ROOT v6.06.04. **Note** the full installation needs close to 20 GB and ROOT 6 compilation needs temporarily about 12 GB to compile the LLVM interpreter. Lets hope that this will improve at some point.
 
+    alibuild/aliBuild build O2
+
 ### Custom O2 installation
 A *development* recipe can be found in this repository.
+
+    cd alidist
+    git remote add matthiasrichter https://github.com/matthiasrichter/alidist
+    git remote update matthiasrichter
+    git branch --track DevelopmentBuild/o2-minimal matthiasrichter/DevelopmentBuild/o2-minimal
+    git checkout DevelopmentBuild/o2-minimal
+    cd ..
+
+Once the remote repository and the remote tracking branch is set up, one can switch arbitrarily between the different branches using `git checkout branchname`.
