@@ -4,8 +4,8 @@ All ALICE software packages can now be built using the **alibuild** script packa
 ### Standard O2 installation
 The standard installation comes with a lot of packages, read below if you want to install a reduced set.
 
-    pip install alibuild
-or you can check out directly the package.
+The official way to install the `alibuild` package is using `pip` which will install it in the system when the recommended command is used `pip install alibuild`  
+Alternatively one can check out directly the package.
 
     git clone https://github.com/alisw/alibuild
 
@@ -30,4 +30,5 @@ A *development* recipe can be found in this repository.
     git checkout DevelopmentBuild/o2-minimal
     cd ..
 
-Once the remote repository and the remote tracking branch is set up, one can switch arbitrarily between the different branches using `git checkout branchname`.
+Build process is now the same as in the standard installation. Once the remote repository and the remote tracking branch is set up, one can switch arbitrarily between the different branches using `git checkout branchname`.
+
